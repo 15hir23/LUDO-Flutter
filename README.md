@@ -49,16 +49,14 @@ File Size: 48.9 MB
 
 ## ✨ Features
 
-### 🎮 Core Screens (Assignment Requirements)
+### 🎮 Core Screens 
 
 | Screen | Description | Status |
 |--------|-------------|--------|
-| **Challenge & Connect** | Two challenge cards with entry coins and play buttons | ✅ Complete |
-| **Loading Screen** | Animated opponent finding with rotating avatars | ✅ Complete |
-| **Match Screen** | Player vs Player reveal with countdown timer | ✅ Complete |
-| **Game Screen** | Full Ludo board with interactive dice rolling | ✅ Complete |
-
-### 🌟 Additional Features (Beyond Assignment)
+| **Challenge & Connect** | Two challenge cards with entry coins and play buttons 
+| **Loading Screen** | Animated opponent finding with rotating avatars 
+| **Match Screen** | Player vs Player reveal with countdown timer 
+| **Game Screen** | Full Ludo board with interactive dice rolling
 
 #### **Splash Screen**
 - Animated logo with elastic scale animation
@@ -447,16 +445,6 @@ ChallengeConnectScreen → LoadingScreen → MatchScreen → GameScreen
 - [ ] Analytics integration
 
 ---
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 📄 License
 
