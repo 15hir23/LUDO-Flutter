@@ -51,8 +51,8 @@ File Size: 48.9 MB
 
 ### 🎮 Core Screens 
 
-| Screen | Description | Status |
-|--------|-------------|--------|
+| Screen | Description 
+|--------|-------------
 | **Challenge & Connect** | Two challenge cards with entry coins and play buttons 
 | **Loading Screen** | Animated opponent finding with rotating avatars 
 | **Match Screen** | Player vs Player reveal with countdown timer 
