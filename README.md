@@ -36,8 +36,6 @@
 
 This is a complete Ludo game UI implementation built with Flutter, featuring modern design principles, smooth animations, and an engaging user experience. The app includes 8 fully functional screens with turn-based gameplay, real-time chat, and comprehensive game statistics.
 
-**Assignment Context:** This project was created as part of a Frontend Developer assignment for Hangoutclub, implementing 4 Figma screens and extending it with additional features to demonstrate Flutter expertise.
-
 ---
 ## Download or Share the App
 
